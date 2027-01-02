@@ -1,0 +1,47 @@
+name: Laporan kendala
+description: Laporkan masalah di TeleScreen
+labels: [bug]
+body:
+  - type: input
+    id: versi
+    attributes:
+      label: Versi aplikasi
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: perangkat
+    attributes:
+      label: Perangkat dan versi Android
+      placeholder: "Android TV / Samsung Galaxy S25 Ultra, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: tahap
+    attributes:
+      label: Kendalanya di tahap apa?
+      options:
+        - Instal aplikasi
+        - Isi api_id/api_hash
+        - Login QR
+        - Login nomor HP / kode / kata sandi
+        - Beranda / daftar chat / daftar video
+        - Streaming / pemutaran video
+        - Pencarian
+        - Unduhan / cache
+        - Pengaturan / proxy
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: kendala
+    attributes:
+      label: Apa kendalanya?
+      description: Ceritakan langkahnya dan apa yang terjadi. Jangan tulis api_hash, kode verifikasi, atau kata sandi Telegram Anda.
+    validations:
+      required: true
+  - type: textarea
+    id: tambahan
+    attributes:
+      label: Screenshot atau keterangan tambahan
+      description: Lampirkan screenshot bila membantu menjelaskan kendalanya.

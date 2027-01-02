@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Kredensial API dan sesi TDLib tidak ikut dicadangkan. -->
+    <exclude domain="sharedpref" path="awd_telescreen_prefs.xml" />
+    <exclude domain="file" path="tdlib/" />
+</full-backup-content>

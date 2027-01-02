@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.AwdTeleScreen" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#070B14</item>
+        <item name="android:statusBarColor">#070B14</item>
+        <item name="android:navigationBarColor">#070B14</item>
+        <item name="android:colorAccent">#38BDF8</item>
+    </style>
+</resources>

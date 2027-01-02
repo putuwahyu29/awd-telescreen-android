@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- File video TDLib ada di filesDir/tdlib/<api_id>/files/... -->
+    <files-path name="tdlib_files" path="tdlib/" />
+    <cache-path name="cache" path="." />
+</paths>

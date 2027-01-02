@@ -1,0 +1,19 @@
+name: Usulan fitur
+description: Usulkan fitur baru untuk TeleScreen
+labels: [enhancement]
+body:
+  - type: textarea
+    id: fitur
+    attributes:
+      label: Fitur yang diusulkan
+      description: Jelaskan fiturnya dan untuk apa. Jangan tulis api_hash atau kata sandi.
+    validations:
+      required: true
+  - type: dropdown
+    id: perangkat
+    attributes:
+      label: Untuk perangkat apa?
+      options:
+        - Android TV
+        - HP Android
+        - Keduanya
